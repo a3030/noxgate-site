@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NOXGATE — The gate opens at night.</title>
+  <meta name="description" content="Noxgate is a 3D sci-fi colony survival strategy game fusing deep settlement simulation, unpredictable night defense, dimensional Rift expeditions, and deterministic Steam co-op. Built in Unity 6 by Overnight Games.">
+  <meta name="theme-color" content="#0c1216">
+  <link rel="canonical" href="https://noxgate.gg/">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+
+  <!-- Open Graph & Social Cards -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://noxgate.gg/">
+  <meta property="og:title" content="NOXGATE — The gate opens at night.">
+  <meta property="og:description" content="Build a colony across four hostile alien worlds. Hold the line at night. Risk your squad through the Noxgate. Solo + 2P deterministic Steam co-op.">
+  <meta property="og:image" content="https://noxgate.gg/assets/og-card.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="NOXGATE — The gate opens at night.">
+  <meta name="twitter:description" content="3D sci-fi colony survival strategy, real-time night defense, dimensional Rift expeditions & deterministic Steam co-op.">
+  <meta name="twitter:image" content="https://noxgate.gg/assets/og-card.jpg">
+
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Noxgate home">
+        <picture>
+          <source srcset="assets/noxgate-logo.webp" type="image/webp">
+          <img src="assets/noxgate-logo.png" alt="Noxgate" width="154" height="44">
+        </picture>
+      </a>
+
+      <nav aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="#loop">Gameplay</a></li>
+          <li><a href="#worlds">Worlds</a></li>
+          <li><a href="#gallery">Screenshots</a></li>
+          <li><a href="#roadmap">Roadmap</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </nav>
+
+      <a class="btn btn-primary btn-sm" href="https://www.youtube.com/@Overnight-Games" target="_blank" rel="noopener noreferrer">
+        Watch Devlog
+      </a>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- ==================== HERO ==================== -->
+    <section id="top" class="hero" aria-labelledby="hero-heading">
+      <picture class="hero-backdrop" aria-hidden="true">
+        <source srcset="assets/hero-unity6.webp" type="image/webp">
+        <img
+          src="assets/hero-unity6.jpg"
+          alt=""
+          width="1920"
+          height="1080"
+          fetchpriority="high"
+          decoding="async"
+        >
+      </picture>
+      <div class="hero-scrim" aria-hidden="true"></div>
+
+      <div class="container hero-content">
+        <p class="eyebrow">Overnight Games · Built in Unity 6 · Windows, macOS &amp; Linux</p>
+
+        <div class="hero-wordmark">
+          <picture>
+            <source srcset="assets/noxgate-logo.webp" type="image/webp">
+            <img
+              src="assets/noxgate-logo.png"
+              alt="Noxgate"
+              width="520"
+              height="150"
+              fetchpriority="high"
+            >
+          </picture>
+        </div>
+
+        <h1 id="hero-heading" class="hero-tagline">The gate opens at night.</h1>
+
+        <p class="hero-lead">
+          A 3D sci-fi colony survival strategy game fusing deep settlement simulation,
+          unpredictable real-time night defense, high-stakes dimensional Rift expeditions,
+          and deterministic Steam co-op.
+        </p>
+
+        <ul class="pill-list" aria-label="Key game details">
+          <li class="pill">4 Hostile Alien Worlds</li>
+          <li class="pill pill-violet">Solo + 2P Deterministic Co-op</li>
+          <li class="pill pill-cyan">Public Demo · June 2027 Steam Next Fest</li>
+        </ul>
+
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="https://www.youtube.com/@Overnight-Games" target="_blank" rel="noopener noreferrer">
+            Follow the YouTube Devlog
+          </a>
+          <a class="btn btn-ghost" href="#gallery">
+            Inspect Live Unity 6 Footage
+          </a>
+          <a class="btn btn-ghost" href="#press">
+            Press &amp; Contact
+          </a>
+        </div>
+
+        <p class="hero-caption">
+          Background scene captured live in-engine in Unity 6 (6000.3 LTS). Steam Coming Soon page opening ahead of June 2027 Steam Next Fest.
+        </p>
+      </div>
+    </section>
+
+    <!-- ==================== TRAILER / DEVLOG SPOTLIGHT ==================== -->
+    <section id="trailer" class="section section-alt" aria-labelledby="trailer-heading">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">01 · Watch Noxgate in Motion</p>
+            <h2 id="trailer-heading">Built Publicly From Day One</h2>
+          </div>
+          <a class="text-link" href="https://www.youtube.com/@Overnight-Games" target="_blank" rel="noopener noreferrer">
+            All episodes on @Overnight-Games →
+          </a>
+        </div>
+
+        <div class="video-stage" id="video-stage">
+          <picture>
+            <source srcset="assets/shot-hub.webp" type="image/webp">
+            <img
+              src="assets/shot-hub.jpg"
+              alt="Live Unity 6 Noxgate colony gameplay showing the Colony Hub, hauling logistics, Commander Vael, and tactical minimap"
+              width="1600"
+              height="900"
+              loading="lazy"
+            >
+          </picture>
+          <div class="video-overlay">
+            <div class="video-meta">
+              <span class="badge-live">Opening Cinematic &amp; Gameplay Trailer In Production</span>
+              <h3>Follow live Unity 6 build updates on YouTube</h3>
+              <p>Deep dives on deterministic 300-mob combat, physical Iron logistics, night lighting, and solo game engineering.</p>
+            </div>
+            <div class="video-cta-wrap" id="video-cta-wrap">
+              <a class="btn btn-primary" href="https://www.youtube.com/@Overnight-Games" target="_blank" rel="noopener noreferrer">
+                Open YouTube Channel
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CORE LOOP ==================== -->
+    <section id="loop" class="section" aria-labelledby="loop-heading">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">02 · Core Gameplay Loop</p>
+            <h2 id="loop-heading">Build by Day. Hold at Night. Risk the Rift.</h2>
+          </div>
+          <p class="section-sub">
+            Most colony builders stay peaceful; most RTS games ditch the living settlement underneath. Noxgate lives in the tension between them.
+          </p>
+        </div>
+
+        <ol class="loop-grid">
+          <li class="card card-top-amber">
+            <p class="step-label">Phase 01 · Day</p>
+            <h3>Build, Extract &amp; Route</h3>
+            <p>Carve a working colony out of alien rock. Balance solar against constant wind and fusion grids, extract and haul physical Iron via autonomous drones, and keep colonists fed, oxygenated, rested, and healthy.</p>
+          </li>
+          <li class="card card-top-cyan">
+            <p class="step-label">Phase 02 · Frontier</p>
+            <h3>Scan, Research &amp; Fortify</h3>
+            <p>Push into uncharted fog-of-war, run holographic DNA field scans on alien organisms, unlock 47 branching Astrolabe technologies with exclusive doctrines, and raise walls with volumetric spotlight turrets.</p>
+          </li>
+          <li class="card card-top-coral">
+            <p class="step-label">Phase 03 · Nightfall</p>
+            <h3>Hold the Perimeter</h3>
+            <p>Every night, native horrors emerge from the dark at unpredictable moments inside the night window. No arbitrary failure timers: what breaks is what you lose, and you fail forward and rebuild.</p>
+          </li>
+          <li class="card card-top-violet">
+            <p class="step-label">Phase 04 · The Rift</p>
+            <h3>Cross the Noxgate</h3>
+            <p>Once built, the Noxgate opens during that same night window. Keep your scarce trained soldiers home to hold the walls, or march them into the Rift Core for rare tech before dawn closes the gate and strands them.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ==================== FOUR WORLDS ==================== -->
+    <section id="worlds" class="section section-alt" aria-labelledby="worlds-heading">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">03 · Four Hostile Worlds</p>
+            <h2 id="worlds-heading">Every World Has Its Own Ecology and Night Threats</h2>
+          </div>
+          <p class="section-sub">
+            Select any world card to inspect the full-resolution live Unity 6 capture.
+          </p>
+        </div>
+
+        <div class="worlds-grid">
+          <article class="world-card">
+            <button
+              type="button"
+              class="shot-trigger"
+              data-lightbox-src="assets/biome-fungal.jpg"
+              data-lightbox-webp="assets/biome-fungal.webp"
+              data-lightbox-title="Fungal Frontier — Bioluminescent canyons, Spore Lurkers &amp; Mush Lords"
+              aria-label="Inspect full-size screenshot of Fungal Frontier"
+            >
+              <picture>
+                <source srcset="assets/biome-fungal.webp" type="image/webp">
+                <img src="assets/biome-fungal.jpg" alt="Fungal Frontier biome in Unity 6 showing bioluminescent purple mushrooms and canyon river" width="1280" height="720" loading="lazy">
+              </picture>
+              <span class="zoom-chip" aria-hidden="true">Expand</span>
+            </button>
+            <div class="world-body">
+              <h3>Fungal Frontier</h3>
+              <p class="world-threat">Threats: Spore Lurkers &amp; Mush Lords</p>
+              <p>Lush alien canyons and bioluminescent spore thickets hiding agile night ambushes and towering Mush Lords.</p>
+            </div>
+          </article>
+
+          <article class="world-card">
+            <button
+              type="button"
+              class="shot-trigger"
+              data-lightbox-src="assets/biome-ice.jpg"
+              data-lightbox-webp="assets/biome-ice.webp"
+              data-lightbox-title="Frozen Expanse (Ice) — Frost Stalkers &amp; severe thermal strain"
+              aria-label="Inspect full-size screenshot of Frozen Expanse"
+            >
+              <picture>
+                <source srcset="assets/biome-ice.webp" type="image/webp">
+                <img src="assets/biome-ice.jpg" alt="Frozen Expanse ice biome in Unity 6 showing the landed Colony Hub and founding crew in snow" width="1280" height="720" loading="lazy">
+              </picture>
+              <span class="zoom-chip" aria-hidden="true">Expand</span>
+            </button>
+            <div class="world-body">
+              <h3>Frozen Expanse</h3>
+              <p class="world-threat">Threats: Frost Stalkers</p>
+              <p>Glacial plains and whiteout pressure where power resilience and tight perimeter coverage decide who sees dawn.</p>
+            </div>
+          </article>
+
+          <article class="world-card">
+            <button
+              type="button"
+              class="shot-trigger"
+              data-lightbox-src="assets/biome-lava.jpg"
+              data-lightbox-webp="assets/biome-lava.webp"
+              data-lightbox-title="Volcanic Basin (Lava) — Magma Beasts &amp; geothermal power tradeoffs"
+              aria-label="Inspect full-size screenshot of Volcanic Basin"
+            >
+              <picture>
+                <source srcset="assets/biome-lava.webp" type="image/webp">
+                <img src="assets/biome-lava.jpg" alt="Volcanic Basin lava biome in Unity 6 showing scorched terrain and Colony Hub" width="1280" height="720" loading="lazy">
+              </picture>
+              <span class="zoom-chip" aria-hidden="true">Expand</span>
+            </button>
+            <div class="world-body">
+              <h3>Volcanic Basin</h3>
+              <p class="world-threat">Threats: Magma Beasts</p>
+              <p>Ash fields and volcanic fissures pairing abundant geothermal potential with relentless nocturnal heat assaults.</p>
+            </div>
+          </article>
+
+          <article class="world-card">
+            <button
+              type="button"
+              class="shot-trigger"
+              data-lightbox-src="assets/biome-swamp.jpg"
+              data-lightbox-webp="assets/biome-swamp.webp"
+              data-lightbox-title="Mire Delta (Swamp) — Swamp Horrors &amp; tight ambush terrain"
+              aria-label="Inspect full-size screenshot of Mire Delta"
+            >
+              <picture>
+                <source srcset="assets/biome-swamp.webp" type="image/webp">
+                <img src="assets/biome-swamp.jpg" alt="Mire Delta swamp biome in Unity 6 showing marshland flora and Colony Hub" width="1280" height="720" loading="lazy">
+              </picture>
+              <span class="zoom-chip" aria-hidden="true">Expand</span>
+            </button>
+            <div class="world-body">
+              <h3>Mire Delta</h3>
+              <p class="world-threat">Threats: Swamp Horrors</p>
+              <p>Dense mire flats and stilt-tree groves forcing careful chokepoint fortification against heavy burrowing assaults.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== GALLERY & CRAFT ==================== -->
+    <section id="gallery" class="section" aria-labelledby="gallery-heading">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">04 · Live Unity 6 Interface &amp; Systems</p>
+            <h2 id="gallery-heading">Challenge Judgment—Never Eyesight or Patience</h2>
+          </div>
+          <p class="section-sub">
+            Work-in-progress Unity 6 builds. Every screenshot below is captured directly from the live game engine.
+          </p>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="gallery-item">
+            <button
+              type="button"
+              class="shot-trigger"
+              data-lightbox-src="assets/shot-hub.jpg"
+              data-lightbox-webp="assets/shot-hub.webp"
+              data-lightbox-title="Style B Command HUD — Orbital Day/Night dial, build dock, Directives &amp; glowing night colony with open Noxgate"
+              aria-label="Inspect full-size screenshot of Style B Command HUD"
+            >
+              <picture>
+                <source srcset="assets/shot-hub.webp" type="image/webp">
+                <img src="assets/shot-hub.jpg" alt="Noxgate Style B PBR Command HUD over a lit Fungal night colony with open Noxgate portal" width="1600" height="900" loading="lazy">
+              </picture>
+              <span class="zoom-chip" aria-hidden="true">Expand</span>
+            </button>
+            <figcaption><strong>Style B PBR Command HUD:</strong> Seamless orbital Day/Night dial, build dock, Directives, and circular minimap over a live Fungal settlement.</figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <button
+              type="button"
+              class="shot-trigger"
+              data-lightbox-src="assets/shot-research.jpg"
+              data-lightbox-webp="assets/shot-research.webp"
+              data-lightbox-title="Colony Research Astrolabe — 47 wired technologies across 5 orbital sectors with exclusive doctrines &amp; schematics"
+              aria-label="Inspect full-size screenshot of Colony Research Astrolabe"
+            >
+              <picture>
+                <source srcset="assets/shot-research.webp" type="image/webp">
+                <img src="assets/shot-research.jpg" alt="Noxgate Colony Research Astrolabe celestial tech web showing Fusion Power toroidal schematic" width="1600" height="900" loading="lazy">
+              </picture>
+              <span class="zoom-chip" aria-hidden="true">Expand</span>
+            </button>
+            <figcaption><strong>Colony Research Astrolabe:</strong> 47 wired technologies across 5 orbital sectors with holographic schematics and exclusive doctrines.</figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <button
+              type="button"
+              class="shot-trigger"
+              data-lightbox-src="assets/shot-dna-scan.jpg"
+              data-lightbox-webp="assets/shot-dna-scan.webp"
+              data-lightbox-title="Holographic DNA Field Scan — Volumetric scan cone &amp; double-helix particle siphon extracting alien telemetry"
+              aria-label="Inspect full-size screenshot of Holographic DNA Field Scan"
+            >
+              <picture>
+                <source srcset="assets/shot-dna-scan.webp" type="image/webp">
+                <img src="assets/shot-dna-scan.jpg" alt="Noxgate colonist performing a volumetric holographic DNA field scan on an alien creature" width="1600" height="900" loading="lazy">
+              </picture>
+              <span class="zoom-chip" aria-hidden="true">Expand</span>
+            </button>
+            <figcaption><strong>Holographic DNA Field Scan:</strong> Custom URP HLSL scan cone &amp; double-helix siphon turning frontier encounters into research breakthroughs.</figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <button
+              type="button"
+              class="shot-trigger"
+              data-lightbox-src="assets/shot-fdm-print.jpg"
+              data-lightbox-webp="assets/shot-fdm-print.webp"
+              data-lightbox-title="Progressive FDM 3D-Print Fabrication — Laser deposition with molten thermal cooling shaders"
+              aria-label="Inspect full-size screenshot of Progressive FDM Fabrication"
+            >
+              <picture>
+                <source srcset="assets/shot-fdm-print.webp" type="image/webp">
+                <img src="assets/shot-fdm-print.jpg" alt="Noxgate laser FDM fabrication printing building walls with glowing orange thermal wake" width="1600" height="900" loading="lazy">
+              </picture>
+              <span class="zoom-chip" aria-hidden="true">Expand</span>
+            </button>
+            <figcaption><strong>Progressive 3D-Print Fabrication:</strong> Construction drones deposit buildings layer by layer with a molten thermal-cooling shader.</figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <button
+              type="button"
+              class="shot-trigger"
+              data-lightbox-src="assets/shot-workforce.jpg"
+              data-lightbox-webp="assets/shot-workforce.webp"
+              data-lightbox-title="3-Shift Workforce Management — Day, Dusk &amp; Night shift scheduling with real-time Iron throughput"
+              aria-label="Inspect full-size screenshot of 3-Shift Workforce Management"
+            >
+              <picture>
+                <source srcset="assets/shot-workforce.webp" type="image/webp">
+                <img src="assets/shot-workforce.jpg" alt="Noxgate Workforce modal managing Day, Dusk, and Night shifts across Extraction Plant and Material Processor" width="1600" height="900" loading="lazy">
+              </picture>
+              <span class="zoom-chip" aria-hidden="true">Expand</span>
+            </button>
+            <figcaption><strong>3-Shift Workforce Scheduling:</strong> Balance Day, Dusk, and Night shifts across extraction, processing, defense, and Rift rosters.</figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <button
+              type="button"
+              class="shot-trigger"
+              data-lightbox-src="assets/shot-recreation.jpg"
+              data-lightbox-webp="assets/shot-recreation.webp"
+              data-lightbox-title="Living Colony Interiors — Colonists seated at Recreation Center tables with 2-bone IK rigs"
+              aria-label="Inspect full-size screenshot of Living Colony Interiors"
+            >
+              <picture>
+                <source srcset="assets/shot-recreation.webp" type="image/webp">
+                <img src="assets/shot-recreation.jpg" alt="Noxgate colonists seated together at a table inside the Recreation Center using 2-bone IK posing" width="1600" height="900" loading="lazy">
+              </picture>
+              <span class="zoom-chip" aria-hidden="true">Expand</span>
+            </button>
+            <figcaption><strong>Living Colony Interiors:</strong> Off-duty colonists walk into facilities, pair at Recreation tables with 2-bone IK posing, rest, and recover.</figcaption>
+          </figure>
+        </div>
+
+        <div class="pillars-bar" aria-label="Technical and accessibility highlights">
+          <div class="pillar-stat">
+            <p class="stat-val">&lt;1 ms</p>
+            <p class="stat-lbl">Deterministic 30 Hz sim tick at 300 active hostiles</p>
+          </div>
+          <div class="pillar-stat">
+            <p class="stat-val stat-violet">2P Co-op</p>
+            <p class="stat-lbl">Host-immediate Steam co-op with live checkpoint resync</p>
+          </div>
+          <div class="pillar-stat">
+            <p class="stat-val stat-cyan">100–200%</p>
+            <p class="stat-lbl">Independent text scale, 4 WCAG-AA colorblind palettes &amp; 31 rebindable keys</p>
+          </div>
+          <div class="pillar-stat">
+            <p class="stat-val stat-green">Zero Slop</p>
+            <p class="stat-lbl">No cash-grab fluff—upgrading prototype assets with human 3D, music &amp; voice craft</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== ROADMAP ==================== -->
+    <section id="roadmap" class="section section-alt" aria-labelledby="roadmap-heading">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">05 · Road to Launch</p>
+            <h2 id="roadmap-heading">Where Noxgate Is Heading</h2>
+          </div>
+          <p class="section-sub">
+            Built transparently by solo developer Andy Smith (Overnight Games) in Apex, North Carolina.
+          </p>
+        </div>
+
+        <ol class="roadmap-grid">
+          <li class="rm-card rm-done">
+            <p class="rm-date">Now · Late 2026</p>
+            <h3>Unity 6 Core Playable</h3>
+            <p>4 worlds, 26 buildings, 47 wired Astrolabe techs, night defense, Rift loop, deterministic Steam co-op, and 3,950+ automated tests running cleanly across Windows, macOS &amp; Linux.</p>
+          </li>
+          <li class="rm-card">
+            <p class="rm-date">Spring 2027</p>
+            <h3>Art, Score &amp; Voice Elevation</h3>
+            <p>Upgrading prototype building meshes, music, and advisor lines with dedicated human 3D artists, original adaptive soundtrack, and professional voice acting for Lund &amp; Vael.</p>
+          </li>
+          <li class="rm-card rm-featured">
+            <p class="rm-date">June 14–21, 2027</p>
+            <h3>Steam Next Fest Public Demo</h3>
+            <p>Polished public demo launching into June 2027 Steam Next Fest so players everywhere can test the Day → Night → Noxgate loop firsthand.</p>
+          </li>
+          <li class="rm-card">
+            <p class="rm-date">Late 2027</p>
+            <h3>Steam Launch</h3>
+            <p>Targeting Q4 2027 launch on Steam (Windows, macOS &amp; Linux) with Steam Deck optimization, localization, and active post-launch support.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ==================== FAQ ==================== -->
+    <section id="faq" class="section" aria-labelledby="faq-heading">
+      <div class="container faq-wrap">
+        <div>
+          <p class="eyebrow">06 · Straight Answers</p>
+          <h2 id="faq-heading">Frequently Asked Questions</h2>
+          <p class="faq-intro">
+            No marketing spin—just straight answers about platforms, co-op, accessibility, and how Noxgate is being built.
+          </p>
+        </div>
+
+        <div class="faq-list">
+          <details name="noxgate-faq" open>
+            <summary>What platforms will Noxgate launch on?</summary>
+            <div class="faq-answer">
+              <p>Noxgate is being built for <strong>PC on Steam</strong> with native builds for <strong>Windows (x64)</strong>, <strong>macOS (Universal Apple Silicon + Intel)</strong>, and <strong>Linux (x64)</strong>, with active optimization toward smooth Steam Deck playability.</p>
+            </div>
+          </details>
+
+          <details name="noxgate-faq">
+            <summary>Can I play solo, or is co-op required?</summary>
+            <div class="faq-answer">
+              <p>Noxgate is a complete, deeply balanced <strong>single-player</strong> game first—and also includes <strong>2-player deterministic Steam co-op</strong> so you and a friend can run a colony and survive nights together with zero input delay and live checkpoint resync.</p>
+            </div>
+          </details>
+
+          <details name="noxgate-faq">
+            <summary>When can I play the public demo?</summary>
+            <div class="faq-answer">
+              <p>We are targeting a polished public demo for <strong>June 14–21, 2027 Steam Next Fest</strong>, following closed playtests and a full human art, music, and voice polish pass. Follow <a href="https://www.youtube.com/@Overnight-Games" target="_blank" rel="noopener noreferrer">@Overnight-Games on YouTube</a> for closed playtest announcements.</p>
+            </div>
+          </details>
+
+          <details name="noxgate-faq">
+            <summary>What accessibility options are built in?</summary>
+            <div class="faq-answer">
+              <p>Accessibility is architectural in Noxgate, not an afterthought: 100%–200% independent text scaling, 4 WCAG-AA colorblind palettes, Reduced Motion (camera shake toggle), 31 rebindable actions across 6 Input System maps, 5 honest difficulty tiers (Sandbox to Brutal), and zero quick-time events.</p>
+            </div>
+          </details>
+
+          <details name="noxgate-faq">
+            <summary>Will there be microtransactions or live-service cash grabs?</summary>
+            <div class="faq-answer">
+              <p>Never. Noxgate is an independent, self-published premium strategy game built by a developer who hates cash-grab games. Buy it once, own the full experience.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PRESS & CONTACT ==================== -->
+    <section id="press" class="section section-alt" aria-labelledby="press-heading">
+      <div class="container">
+        <div class="press-card">
+          <div>
+            <p class="eyebrow">Press, Creators &amp; Partners</p>
+            <h2 id="press-heading">Want a Preview Build or Fact Sheet?</h2>
+            <p class="press-desc">
+              Strategy creators, press, and festival scouts can reach Andy Smith directly for Steam preview keys, high-resolution Unity 6 media, or interview requests.
+            </p>
+          </div>
+          <div class="press-actions">
+            <a class="btn btn-primary" href="mailto:hello@noxgate.gg?subject=Noxgate%20Inquiry">
+              Email hello@noxgate.gg
+            </a>
+            <a class="btn btn-ghost" href="https://www.youtube.com/@Overnight-Games" target="_blank" rel="noopener noreferrer">
+              YouTube Devlog
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <p class="footer-brand"><strong>NOXGATE</strong> · Overnight Games</p>
+        <p class="footer-meta">Independent solo studio in Apex, North Carolina · Built with Unity 6</p>
+      </div>
+      <div class="footer-links">
+        <a href="https://www.youtube.com/@Overnight-Games" target="_blank" rel="noopener noreferrer">YouTube</a>
+        <a href="mailto:hello@noxgate.gg">hello@noxgate.gg</a>
+        <a href="#top">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Native Light-Dismiss Lightbox Dialog (Modern Web Guidance) -->
+  <dialog id="lightbox" class="lightbox" closedby="any" aria-labelledby="lightbox-caption">
+    <div class="lightbox-frame">
+      <div class="lightbox-header">
+        <p id="lightbox-caption" class="lightbox-caption"></p>
+        <form method="dialog">
+          <button type="submit" class="btn-close" aria-label="Close screenshot viewer">Close ×</button>
+        </form>
+      </div>
+      <div class="lightbox-body">
+        <picture>
+          <source id="lightbox-webp" srcset="" type="image/webp">
+          <img id="lightbox-img" src="" alt="" width="1600" height="900">
+        </picture>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>
