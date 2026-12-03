@@ -41,6 +41,7 @@
         <ul class="nav-list">
           <li><a href="#loop">Gameplay</a></li>
           <li><a href="#worlds">Worlds</a></li>
+          <li><a href="#threats">Threats</a></li>
           <li><a href="#gallery">Screenshots</a></li>
           <li><a href="#roadmap">Roadmap</a></li>
           <li><a href="#faq">FAQ</a></li>
@@ -300,12 +301,144 @@
       </div>
     </section>
 
-    <!-- ==================== GALLERY & CRAFT ==================== -->
-    <section id="gallery" class="section" aria-labelledby="gallery-heading">
+    <!-- ==================== NIGHT THREATS / BESTIARY ==================== -->
+    <section id="threats" class="section" aria-labelledby="threats-heading">
       <div class="container">
         <div class="section-head">
           <div>
-            <p class="eyebrow">04 · Live Unity 6 Interface &amp; Systems</p>
+            <p class="eyebrow">04 · Night Threats &amp; Bestiary</p>
+            <h2 id="threats-heading">What Hunts You in the Dark</h2>
+          </div>
+          <p class="section-sub">
+            Every creature below is captured or rendered directly from Noxgate’s real in-game 3D models. Click any threat to inspect full-size.
+          </p>
+        </div>
+
+        <article class="threat-feature">
+          <button
+            type="button"
+            class="shot-trigger"
+            data-lightbox-src="assets/creature-spore-lurker.jpg"
+            data-lightbox-webp="assets/creature-spore-lurker.webp"
+            data-lightbox-title="Spore Lurker — Live Unity 6 capture with continuous terrain-conforming toxic spore ribbon"
+            aria-label="Inspect full-size Unity 6 shot of the Spore Lurker"
+          >
+            <picture>
+              <source srcset="assets/creature-spore-lurker.webp" type="image/webp">
+              <img src="assets/creature-spore-lurker.jpg" alt="Spore Lurker alien arachnid stalking across dark terrain leaving a glowing green toxic spore trail in Unity 6" width="1280" height="720" loading="lazy">
+            </picture>
+            <span class="zoom-chip" aria-hidden="true">Expand</span>
+          </button>
+          <div class="threat-feature-body">
+            <span class="threat-tag threat-tag-green">Live Unity 6 · Night Swarmer</span>
+            <h3>Spore Lurker</h3>
+            <p>
+              Fast four-legged ambush stalkers that probe perimeter gaps at nightfall, laying down continuous toxic spore ribbons across uneven ground.
+            </p>
+            <p>
+              After your turrets drop them, send colonists out at dawn to run holographic DNA field scans on fallen specimens and unlock Xenobiology technologies.
+            </p>
+          </div>
+        </article>
+
+        <div class="creatures-grid">
+          <article class="creature-card">
+            <button
+              type="button"
+              class="shot-trigger"
+              data-lightbox-src="assets/creature-mush-lord.jpg"
+              data-lightbox-webp="assets/creature-mush-lord.webp"
+              data-lightbox-title="Mush Lord — Fungal Frontier siege titan with glowing bioluminescent ribcage core"
+              aria-label="Inspect full-size 3D render of the Mush Lord"
+            >
+              <picture>
+                <source srcset="assets/creature-mush-lord.webp" type="image/webp">
+                <img src="assets/creature-mush-lord.jpg" alt="Mush Lord towering alien fungal titan raising twin stone-mycelium mauls with a glowing violet core" width="1280" height="720" loading="lazy">
+              </picture>
+              <span class="zoom-chip" aria-hidden="true">Expand</span>
+            </button>
+            <div class="creature-body">
+              <span class="threat-tag threat-tag-violet">Fungal Frontier · Siege Titan</span>
+              <h3>Mush Lord</h3>
+              <p>A bioluminescent fungal behemoth that marches through spotlight beams with twin stone-mycelium mauls built to crack unreinforced walls.</p>
+            </div>
+          </article>
+
+          <article class="creature-card">
+            <button
+              type="button"
+              class="shot-trigger"
+              data-lightbox-src="assets/creature-ice-lord.jpg"
+              data-lightbox-webp="assets/creature-ice-lord.webp"
+              data-lightbox-title="Ice Lord — Frozen Expanse crystalline colossus"
+              aria-label="Inspect full-size 3D render of the Ice Lord"
+            >
+              <picture>
+                <source srcset="assets/creature-ice-lord.webp" type="image/webp">
+                <img src="assets/creature-ice-lord.jpg" alt="Ice Lord massive crystalline frost colossus striding forward in blue arctic light" width="1280" height="720" loading="lazy">
+              </picture>
+              <span class="zoom-chip" aria-hidden="true">Expand</span>
+            </button>
+            <div class="creature-body">
+              <span class="threat-tag threat-tag-cyan">Frozen Expanse · Glacial Colossus</span>
+              <h3>Ice Lord</h3>
+              <p>Sheathed in jagged glacial armor, this relentless frontier stalker forces overlapping heavy fire across freezing, power-starved nights.</p>
+            </div>
+          </article>
+
+          <article class="creature-card">
+            <button
+              type="button"
+              class="shot-trigger"
+              data-lightbox-src="assets/creature-lava-lord.jpg"
+              data-lightbox-webp="assets/creature-lava-lord.webp"
+              data-lightbox-title="Lava Lord — Volcanic Basin obsidian and molten-magma titan"
+              aria-label="Inspect full-size 3D render of the Lava Lord"
+            >
+              <picture>
+                <source srcset="assets/creature-lava-lord.webp" type="image/webp">
+                <img src="assets/creature-lava-lord.jpg" alt="Lava Lord horned obsidian and molten-magma alien titan lunging with a glowing claw" width="1280" height="720" loading="lazy">
+              </picture>
+              <span class="zoom-chip" aria-hidden="true">Expand</span>
+            </button>
+            <div class="creature-body">
+              <span class="threat-tag threat-tag-coral">Volcanic Basin · Molten Titan</span>
+              <h3>Lava Lord</h3>
+              <p>Cracked obsidian plates veined with molten fire—punishes thin defensive perimeters and tests whether your power grid can hold under sustained siege.</p>
+            </div>
+          </article>
+
+          <article class="creature-card">
+            <button
+              type="button"
+              class="shot-trigger"
+              data-lightbox-src="assets/creature-swamp-lord.jpg"
+              data-lightbox-webp="assets/creature-swamp-lord.webp"
+              data-lightbox-title="Swamp Lord — Mire Delta vine-armored marsh colossus"
+              aria-label="Inspect full-size 3D render of the Swamp Lord"
+            >
+              <picture>
+                <source srcset="assets/creature-swamp-lord.webp" type="image/webp">
+                <img src="assets/creature-swamp-lord.jpg" alt="Swamp Lord horned vine-armored marsh horror with glowing eyes emerging from dark green fog" width="1280" height="720" loading="lazy">
+              </picture>
+              <span class="zoom-chip" aria-hidden="true">Expand</span>
+            </button>
+            <div class="creature-body">
+              <span class="threat-tag threat-tag-green">Mire Delta · Marsh Colossus</span>
+              <h3>Swamp Lord</h3>
+              <p>Rising out of dense wetland fog, these vine-armored brutes close distance fast along narrow stilt-tree chokepoints.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== GALLERY & CRAFT ==================== -->
+    <section id="gallery" class="section section-alt" aria-labelledby="gallery-heading">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">05 · Live Unity 6 Interface &amp; Systems</p>
             <h2 id="gallery-heading">Challenge Judgment—Never Eyesight or Patience</h2>
           </div>
           <p class="section-sub">
@@ -445,11 +578,11 @@
     </section>
 
     <!-- ==================== ROADMAP ==================== -->
-    <section id="roadmap" class="section section-alt" aria-labelledby="roadmap-heading">
+    <section id="roadmap" class="section" aria-labelledby="roadmap-heading">
       <div class="container">
         <div class="section-head">
           <div>
-            <p class="eyebrow">05 · Road to Launch</p>
+            <p class="eyebrow">06 · Road to Launch</p>
             <h2 id="roadmap-heading">Where Noxgate Is Heading</h2>
           </div>
           <p class="section-sub">
@@ -483,10 +616,10 @@
     </section>
 
     <!-- ==================== FAQ ==================== -->
-    <section id="faq" class="section" aria-labelledby="faq-heading">
+    <section id="faq" class="section section-alt" aria-labelledby="faq-heading">
       <div class="container faq-wrap">
         <div>
-          <p class="eyebrow">06 · Straight Answers</p>
+          <p class="eyebrow">07 · Straight Answers</p>
           <h2 id="faq-heading">Frequently Asked Questions</h2>
           <p class="faq-intro">
             No marketing spin—just straight answers about platforms, co-op, accessibility, and how Noxgate is being built.
@@ -533,7 +666,7 @@
     </section>
 
     <!-- ==================== PRESS & CONTACT ==================== -->
-    <section id="press" class="section section-alt" aria-labelledby="press-heading">
+    <section id="press" class="section" aria-labelledby="press-heading">
       <div class="container">
         <div class="press-card">
           <div>

@@ -444,12 +444,118 @@ h3 {
   margin: 0 0 0.45rem 0 !important;
 }
 
-/* ==================== WORLDS & GALLERY ==================== */
+/* ==================== WORLDS, THREATS & GALLERY ==================== */
 .worlds-grid,
+.creatures-grid,
 .gallery-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 460px), 1fr));
   gap: 1.4rem;
+}
+
+.threat-feature {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+  margin-bottom: 1.4rem;
+}
+
+.threat-feature .shot-trigger {
+  height: 100%;
+  min-height: 280px;
+}
+
+.threat-feature-body {
+  padding: clamp(1.35rem, 1rem + 1.2vw, 2rem);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0.65rem;
+}
+
+.threat-feature-body h3 {
+  font-size: clamp(1.3rem, 1.1rem + 0.6vw, 1.65rem);
+  margin: 0;
+}
+
+.threat-feature-body p {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: 0.96rem;
+}
+
+.threat-tag {
+  display: inline-block;
+  align-self: flex-start;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  padding: 0.22rem 0.6rem;
+  border-radius: 999px;
+  border: 1px solid rgba(232, 164, 94, 0.38);
+  background: rgba(232, 164, 94, 0.12);
+  color: var(--amber);
+}
+
+.threat-tag-violet {
+  color: #cab3ff;
+  background: rgba(164, 125, 255, 0.14);
+  border-color: rgba(164, 125, 255, 0.38);
+}
+
+.threat-tag-cyan {
+  color: var(--cyan);
+  background: rgba(87, 214, 210, 0.13);
+  border-color: rgba(87, 214, 210, 0.38);
+}
+
+.threat-tag-coral {
+  color: #ff9c8f;
+  background: rgba(239, 116, 103, 0.14);
+  border-color: rgba(239, 116, 103, 0.42);
+}
+
+.threat-tag-green {
+  color: var(--green);
+  background: rgba(105, 212, 148, 0.13);
+  border-color: rgba(105, 212, 148, 0.38);
+}
+
+.creature-card {
+  margin: 0;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.creature-body {
+  padding: 1.15rem 1.3rem 1.3rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.creature-body h3 {
+  margin: 0.1rem 0 0 0;
+}
+
+.creature-body p {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: 0.93rem;
+}
+
+@media (max-width: 860px) {
+  .threat-feature {
+    grid-template-columns: 1fr;
+  }
 }
 
 .world-card,
