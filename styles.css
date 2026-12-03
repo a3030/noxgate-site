@@ -552,6 +552,21 @@ h3 {
   font-size: 0.93rem;
 }
 
+.threats-note {
+  margin: 1.4rem 0 0 0;
+  padding: 0.95rem 1.25rem;
+  border-radius: var(--radius);
+  border: 1px dashed rgba(240, 234, 220, 0.22);
+  background: rgba(240, 234, 220, 0.03);
+  color: var(--text-muted);
+  font-size: 0.92rem;
+  line-height: 1.5;
+}
+
+.threats-note strong {
+  color: var(--porcelain);
+}
+
 @media (max-width: 860px) {
   .threat-feature {
     grid-template-columns: 1fr;
