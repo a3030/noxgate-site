@@ -22,8 +22,8 @@
   <meta name="twitter:description" content="3D sci-fi colony survival strategy, real-time night defense, dimensional Rift expeditions &amp; deterministic Steam co-op.">
   <meta name="twitter:image" content="https://noxgate.gg/assets/og-card.jpg">
 
-  <link rel="stylesheet" href="styles.css?v=20261214b">
-  <script src="app.js?v=20261214b" defer></script>
+  <link rel="stylesheet" href="styles.css?v=20261217d">
+  <script src="app.js?v=20261217d" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -44,7 +44,7 @@
           <li><a href="#threats">Bestiary</a></li>
           <li><a href="#gallery">Craft</a></li>
           <li><a href="#roadmap">Roadmap</a></li>
-          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#press">Press Kit</a></li>
         </ul>
       </nav>
 
@@ -120,8 +120,8 @@
         </ul>
 
         <div class="hero-actions">
-          <a class="btn btn-primary" data-steam-cta href="https://www.youtube.com/@Overnight-Games" target="_blank" rel="noopener noreferrer">
-            Follow the YouTube Devlog
+          <a class="btn btn-primary" data-steam-cta href="#notify">
+            Get Launch &amp; Demo Alerts
           </a>
           <a class="btn btn-ghost" href="#worlds">
             Drag Day → Midnight
@@ -161,10 +161,10 @@
 
         <div class="video-stage reveal-card" id="video-stage">
           <picture>
-            <source srcset="assets/shot-colony-dusk.webp" type="image/webp">
+            <source srcset="assets/trailer-poster.webp" type="image/webp">
             <img
-              src="assets/shot-colony-dusk.jpg"
-              alt="Live Unity 6 Noxgate twilight colony featuring the Quantum Umbra Noxgate, Drop Ship, Spaceport, Hydro Farm, spotlights, and glowing alien flora"
+              src="assets/trailer-poster.jpg"
+              alt="Live Unity 6 Noxgate night colony featuring the landed Drop Ship, blazing violet Quantum Umbra Noxgate, Hydro Farm, and glowing cyan fungal canopy"
               width="1280"
               height="720"
               loading="lazy"
@@ -172,13 +172,13 @@
           </picture>
           <div class="video-overlay">
             <div class="video-meta">
-              <span class="badge-live">Latest Episode · Devlog #8 (4K Live Unity 6)</span>
-              <h3>I Built a Colony Sim in 1 Day — Here's What 9 Months Looks Like</h3>
-              <p>Deep dive into deterministic 30 Hz co-op, adaptive flow-field AI, 3D-printing drone logistics, regional fauna, and volumetric night lighting.</p>
+              <span class="badge-live">Official Gameplay Trailer · Live Unity 6</span>
+              <h3>NOXGATE — Official Gameplay Trailer | Build for Midnight</h3>
+              <p>Build by day across four alien worlds. Hold the line against Biome Titans at night. Risk your squad through the Noxgate—solo or in up to 4-player deterministic Steam co-op.</p>
             </div>
             <div class="video-cta-wrap" id="video-cta-wrap">
-              <a class="btn btn-primary" href="https://www.youtube.com/watch?v=xBic9y7Ay2c" target="_blank" rel="noopener noreferrer">
-                Watch Devlog #8 on YouTube
+              <a class="btn btn-primary" href="https://youtu.be/vAaQD_kfP8o" target="_blank" rel="noopener noreferrer">
+                Watch Official Trailer on YouTube
               </a>
             </div>
           </div>
@@ -230,17 +230,17 @@
                 loop
                 playsinline
                 preload="none"
-                poster="assets/shot-dna-scan.jpg"
-                aria-label="Live Unity 6 loop showing a colonist running a glowing cyan holographic DNA field scan"
+                poster="assets/shot-canyon.jpg"
+                aria-label="Live Unity 6 sweep across a 5x Frontier bioluminescent fungal canyon and rushing turquoise river"
               >
-                <source src="assets/video/loop-dna-scan.mp4" type="video/mp4">
+                <source src="assets/video/loop-frontier-canyon.mp4" type="video/mp4">
               </video>
-              <span class="media-chip">Live Unity 6 · Field Telemetry</span>
+              <span class="media-chip">Live Unity 6 · 5× Frontier Maps</span>
             </div>
             <div class="loop-body">
               <p class="step-label">Phase 02 · Frontier</p>
-              <h3>Scan, Research &amp; Fortify</h3>
-              <p>Push into uncharted fog-of-war, run holographic DNA field scans on alien flora and fallen predators, unlock 60 branching Astrolabe techs across 6 orbital sectors, and fortify against recovering enemy lairs.</p>
+              <h3>Explore, Research &amp; Fortify</h3>
+              <p>Push across 5× expanded Frontier canyons, survey native ecosystems to unlock 60 branching Astrolabe techs across 6 orbital sectors, and snap 16-angle walls into natural cliffs against recovering lairs.</p>
             </div>
           </li>
 
@@ -252,17 +252,17 @@
                 loop
                 playsinline
                 preload="none"
-                poster="assets/biome-fungal.jpg"
-                aria-label="Live Unity 6 loop showing turret spotlights tracking and firing on alien titans at night"
+                poster="assets/shot-titan-combat.jpg"
+                aria-label="Live Unity 6 loop showing the four-legged Magma Beast Titan telegraphing a molten lava fault eruption in world space"
               >
-                <source src="assets/video/loop-night-siege.mp4" type="video/mp4">
+                <source src="assets/video/loop-titan-combat.mp4?v=20261217c" type="video/mp4">
               </video>
-              <span class="media-chip">Live Unity 6 · Night Siege</span>
+              <span class="media-chip">Live Unity 6 · Biome Titans</span>
             </div>
             <div class="loop-body">
               <p class="step-label">Phase 03 · Nightfall</p>
               <h3>Hold the Perimeter</h3>
-              <p>Every night, native horrors emerge from the dark at unpredictable moments inside the night window. No arbitrary failure timers: what breaks is what you lose, and you fail forward and rebuild.</p>
+              <p>Every night, native predators and towering Biome Titans strike at unpredictable moments with readable world-space telegraphs. No arbitrary failure timers: what breaks is what you lose, and you fail forward and rebuild.</p>
             </div>
           </li>
 
@@ -381,14 +381,14 @@
                 <h3 id="world-active-name">Fungal Frontier</h3>
                 <span class="threat-tag threat-tag-violet" id="world-active-badge">Bioluminescent Canopy</span>
               </div>
-              <p class="world-threat" id="world-active-threats">Native Fauna: Spore Swarmers, Mush Lords &amp; Spore Titans</p>
+              <p class="world-threat" id="world-active-threats">Native Threats: Spore Swarmers, Wall Sappers, Mushroom Lords &amp; Spore Titans</p>
               <p class="world-desc" id="world-active-desc">
                 Towering bioluminescent mushroom groves, glowing turquoise canyon cascades, and pulsing mycelial veins that light up the frontier floor once nightfall hits.
               </p>
             </div>
             <div class="world-stage-actions">
               <button type="button" class="btn btn-ghost btn-sm" id="world-inspect-fauna" data-jump-biome="fungal">
-                Inspect Fungal Fauna ↓
+                Inspect Fungal Creatures ↓
               </button>
             </div>
           </div>
@@ -467,7 +467,7 @@
             <h2 id="threats-heading">What Hunts You in the Dark</h2>
           </div>
           <p class="section-sub">
-            Live Unity 6 motion captures and studio renders of our rigged 3D regional fauna—each species built around distinct behaviors and tactical counterplay.
+            100% live in-engine Unity 6 footage of our current regional predators and Biome Titans—each species built around readable world-space attacks and distinct tactical counterplay.
           </p>
         </div>
 
@@ -527,12 +527,12 @@
         <div class="bestiary-toolbar">
           <div class="filter-bar" role="group" aria-label="Filter creatures by world">
             <button type="button" class="filter-btn is-active" data-biome-filter="all" aria-pressed="true">All Worlds <span class="filter-count">8</span></button>
-            <button type="button" class="filter-btn" data-biome-filter="fungal" aria-pressed="false">Fungal <span class="filter-count">2</span></button>
-            <button type="button" class="filter-btn" data-biome-filter="ice" aria-pressed="false">Ice <span class="filter-count">2</span></button>
+            <button type="button" class="filter-btn" data-biome-filter="fungal" aria-pressed="false">Fungal <span class="filter-count">4</span></button>
+            <button type="button" class="filter-btn" data-biome-filter="ice" aria-pressed="false">Ice <span class="filter-count">1</span></button>
             <button type="button" class="filter-btn" data-biome-filter="lava" aria-pressed="false">Lava <span class="filter-count">2</span></button>
-            <button type="button" class="filter-btn" data-biome-filter="swamp" aria-pressed="false">Swamp <span class="filter-count">2</span></button>
+            <button type="button" class="filter-btn" data-biome-filter="swamp" aria-pressed="false">Swamp <span class="filter-count">1</span></button>
           </div>
-          <p class="filter-status" id="filter-status" aria-live="polite">Showing 8 regional fauna across all 4 worlds</p>
+          <p class="filter-status" id="filter-status" aria-live="polite">Showing 8 live Unity 6 creatures across all 4 worlds</p>
         </div>
 
         <div class="creatures-grid" id="creatures-grid">
@@ -568,162 +568,225 @@
           </article>
 
           <article class="creature-card creature-card-fungal reveal-card" data-biome="fungal">
-            <button
-              type="button"
-              class="shot-trigger"
-              data-lightbox-src="assets/creature-spore-titan.jpg"
-              data-lightbox-webp="assets/creature-spore-titan.webp"
-              data-lightbox-title="Fungal Spore Titan — Live Unity 6 apex biome colossus amid bioluminescent flora"
-              aria-label="Inspect full-size Unity 6 shot of the Fungal Spore Titan"
-            >
-              <picture>
-                <source srcset="assets/creature-spore-titan.webp" type="image/webp">
-                <img src="assets/creature-spore-titan.jpg" alt="Fungal Spore Titan towering crimson-capped alien colossus with glowing cyan chest veins standing in alien grass in Unity 6" width="1440" height="810" loading="lazy">
-              </picture>
-              <span class="zoom-chip" aria-hidden="true">Expand</span>
-            </button>
+            <div class="card-video-wrap">
+              <video
+                class="viewport-video"
+                muted
+                loop
+                playsinline
+                preload="none"
+                poster="assets/creature-spore-titan.jpg"
+                aria-label="Live Unity 6 clip of the Fungal Spore Titan surging forward, pulsing a crimson hyphae nova, and launching caustic spore volleys"
+              >
+                <source src="assets/video/loop-spore-titan.mp4?v=20261217c" type="video/mp4">
+              </video>
+              <button
+                type="button"
+                class="zoom-chip zoom-chip-btn"
+                data-lightbox-src="assets/creature-spore-titan.jpg"
+                data-lightbox-webp="assets/creature-spore-titan.webp"
+                data-lightbox-title="Fungal Spore Titan — Live Unity 6 biome colossus pulsing its hyphae nova and scattering defending crew"
+                aria-label="Inspect full-size Unity 6 still of the Fungal Spore Titan"
+              >
+                Expand
+              </button>
+            </div>
             <div class="creature-body">
               <span class="threat-tag threat-tag-violet">Fungal Frontier · Live Unity 6</span>
               <h3>Fungal Spore Titan</h3>
-              <p>A towering late-game fungal colossus that marches on mature colonies under overlapping turret spotlights, testing deep perimeter defenses.</p>
+              <p>A towering fungal colossus that stalks into turret killboxes, ruptures the ground with spreading hyphae novas, and rains caustic spore volleys onto pinned squads.</p>
+            </div>
+          </article>
+
+          <article class="creature-card creature-card-fungal reveal-card" data-biome="fungal">
+            <div class="card-video-wrap">
+              <video
+                class="viewport-video"
+                muted
+                loop
+                playsinline
+                preload="none"
+                poster="assets/creature-mush-lord.jpg"
+                aria-label="Live Unity 6 close-up of the towering Mushroom Lord chasing a colonist soldier and swinging heavy club arms"
+              >
+                <source src="assets/video/loop-mush-lord.mp4" type="video/mp4">
+              </video>
+              <button
+                type="button"
+                class="zoom-chip zoom-chip-btn"
+                data-lightbox-src="assets/creature-mush-lord.jpg"
+                data-lightbox-webp="assets/creature-mush-lord.webp"
+                data-lightbox-title="Mushroom Lord — Live Unity 6 heavyweight fungal siege breaker swinging crushing cleaves"
+                aria-label="Inspect full-size Unity 6 still of the Mushroom Lord"
+              >
+                Expand
+              </button>
+            </div>
+            <div class="creature-body">
+              <span class="threat-tag threat-tag-violet">Fungal Frontier · Live Unity 6</span>
+              <h3>Mushroom Lord</h3>
+              <p>A heavy-armored night siege breaker whose bioluminescent core flares before sweeping club cleaves—kite its wind-up and break its armor with concentrated fire.</p>
+            </div>
+          </article>
+
+          <article class="creature-card creature-card-fungal reveal-card" data-biome="fungal">
+            <div class="card-video-wrap">
+              <video
+                class="viewport-video"
+                muted
+                loop
+                playsinline
+                preload="none"
+                poster="assets/creature-wall-sapper.jpg"
+                aria-label="Live Unity 6 clip of a Wall Sapper charging a colony defense wall and detonating a fiery breach charge"
+              >
+                <source src="assets/video/loop-wall-sapper.mp4" type="video/mp4">
+              </video>
+              <button
+                type="button"
+                class="zoom-chip zoom-chip-btn"
+                data-lightbox-src="assets/creature-wall-sapper.jpg"
+                data-lightbox-webp="assets/creature-wall-sapper.webp"
+                data-lightbox-title="Wall Sapper — Live Unity 6 fortification breacher detonating against perimeter walls"
+                aria-label="Inspect full-size Unity 6 still of the Wall Sapper"
+              >
+                Expand
+              </button>
+            </div>
+            <div class="creature-body">
+              <span class="threat-tag threat-tag-violet">Fungal Frontier · Live Unity 6</span>
+              <h3>Wall Sapper</h3>
+              <p>Volatile perimeter breachers that sprint directly at chokepoint walls and detonate on contact—intercept them early before they blow a hole for the pack behind them.</p>
             </div>
           </article>
 
           <article class="creature-card creature-card-ice reveal-card" data-biome="ice">
-            <button
-              type="button"
-              class="shot-trigger"
-              data-lightbox-src="assets/creature-compass-elk.jpg"
-              data-lightbox-webp="assets/creature-compass-elk.webp"
-              data-lightbox-title="Compass Elk — Rigged 3D model for Frozen Expanse with crystalline glacial antlers"
-              aria-label="Inspect full-size 3D render of the Compass Elk"
-            >
-              <picture>
-                <source srcset="assets/creature-compass-elk.webp" type="image/webp">
-                <img src="assets/creature-compass-elk.jpg" alt="Compass Elk rigged 3D arctic stag with luminous crystalline antlers" width="1280" height="720" loading="lazy">
-              </picture>
-              <span class="zoom-chip" aria-hidden="true">Expand</span>
-            </button>
-            <div class="creature-body">
-              <span class="threat-tag threat-tag-cyan">Frozen Expanse · 3D Asset Studio</span>
-              <h3>Compass Elk</h3>
-              <p>Migrating herds lock onto active colony power signatures across the snow—shut down their chosen facility to divert the stampede away from your walls.</p>
+            <div class="card-video-wrap">
+              <video
+                class="viewport-video"
+                muted
+                loop
+                playsinline
+                preload="none"
+                poster="assets/creature-ice-lord.jpg"
+                aria-label="Live Unity 6 clip of the Ice Lord Titan stalking across snow and firing frost-circuit energy beams through colony solar arrays"
+              >
+                <source src="assets/video/loop-ice-lord.mp4?v=20261217c" type="video/mp4">
+              </video>
+              <button
+                type="button"
+                class="zoom-chip zoom-chip-btn"
+                data-lightbox-src="assets/creature-ice-lord.jpg"
+                data-lightbox-webp="assets/creature-ice-lord.webp"
+                data-lightbox-title="Ice Lord — Live Unity 6 Frozen Expanse Biome Titan channeling frost-circuit arcs into colony power structures"
+                aria-label="Inspect full-size Unity 6 still of the Ice Lord"
+              >
+                Expand
+              </button>
             </div>
-          </article>
-
-          <article class="creature-card creature-card-ice reveal-card" data-biome="ice">
-            <button
-              type="button"
-              class="shot-trigger"
-              data-lightbox-src="assets/creature-veil-ray.jpg"
-              data-lightbox-webp="assets/creature-veil-ray.webp"
-              data-lightbox-title="Veil Ray — Rigged 3D model for Frozen Expanse that screens advancing packs from automated turrets"
-              aria-label="Inspect full-size 3D render of the Veil Ray"
-            >
-              <picture>
-                <source srcset="assets/creature-veil-ray.webp" type="image/webp">
-                <img src="assets/creature-veil-ray.jpg" alt="Veil Ray rigged 3D bioluminescent winged ice manta" width="1280" height="720" loading="lazy">
-              </picture>
-              <span class="zoom-chip" aria-hidden="true">Expand</span>
-            </button>
             <div class="creature-body">
-              <span class="threat-tag threat-tag-cyan">Frozen Expanse · 3D Asset Studio</span>
-              <h3>Veil Ray</h3>
-              <p>Glides above incoming herds to refract and screen them from automated turret locks—reposition mobile squads to break its refractive cover.</p>
+              <span class="threat-tag threat-tag-cyan">Frozen Expanse · Live Unity 6</span>
+              <h3>Ice Lord</h3>
+              <p>A crystalline digitigrade Biome Titan that stakes into the snow and arcs frost-circuit discharges across nearby power grids—flank its heavy frontal plates to shatter its armor.</p>
             </div>
           </article>
 
           <article class="creature-card creature-card-lava reveal-card" data-biome="lava">
-            <button
-              type="button"
-              class="shot-trigger"
-              data-lightbox-src="assets/creature-basalt-drummer.jpg"
-              data-lightbox-webp="assets/creature-basalt-drummer.webp"
-              data-lightbox-title="Basalt Drummer — Rigged 3D model for Volcanic Basin with twin amber acoustic plates"
-              aria-label="Inspect full-size 3D render of the Basalt Drummer"
-            >
-              <picture>
-                <source srcset="assets/creature-basalt-drummer.webp" type="image/webp">
-                <img src="assets/creature-basalt-drummer.jpg" alt="Basalt Drummer rigged 3D armored volcanic scarab with glowing amber acoustic drums" width="1280" height="720" loading="lazy">
-              </picture>
-              <span class="zoom-chip" aria-hidden="true">Expand</span>
-            </button>
+            <div class="card-video-wrap">
+              <video
+                class="viewport-video"
+                muted
+                loop
+                playsinline
+                preload="none"
+                poster="assets/creature-magma-beast.jpg"
+                aria-label="Live Unity 6 clip of the four-legged Magma Beast Titan splitting basalt ground open with glowing molten eruptions"
+              >
+                <source src="assets/video/loop-magma-beast.mp4?v=20261217c" type="video/mp4">
+              </video>
+              <button
+                type="button"
+                class="zoom-chip zoom-chip-btn"
+                data-lightbox-src="assets/creature-magma-beast.jpg"
+                data-lightbox-webp="assets/creature-magma-beast.webp"
+                data-lightbox-title="Magma Beast — Live Unity 6 four-legged Volcanic Basin Biome Titan erupting molten faults beneath a Wind Turbine"
+                aria-label="Inspect full-size Unity 6 still of the Magma Beast"
+              >
+                Expand
+              </button>
+            </div>
             <div class="creature-body">
-              <span class="threat-tag threat-tag-coral">Volcanic Basin · 3D Asset Studio</span>
-              <h3>Basalt Drummer</h3>
-              <p>Four resonant beats telegraph a shattering seismic wave—flank both sides together to silence its drums or pull your defenders clear before impact.</p>
+              <span class="threat-tag threat-tag-coral">Volcanic Basin · Live Unity 6</span>
+              <h3>Magma Beast</h3>
+              <p>A four-legged obsidian-and-gold Volcanic Titan that tracks moving targets before locking and splitting the basalt floor open in a searing cross of molten lava.</p>
             </div>
           </article>
 
           <article class="creature-card creature-card-lava reveal-card" data-biome="lava">
-            <button
-              type="button"
-              class="shot-trigger"
-              data-lightbox-src="assets/creature-cinder-moth.jpg"
-              data-lightbox-webp="assets/creature-cinder-moth.webp"
-              data-lightbox-title="Cinder Moth — Rigged 3D model for Volcanic Basin with ember-patterned wings"
-              aria-label="Inspect full-size 3D render of the Cinder Moth"
-            >
-              <picture>
-                <source srcset="assets/creature-cinder-moth.webp" type="image/webp">
-                <img src="assets/creature-cinder-moth.jpg" alt="Cinder Moth rigged 3D volcanic giant moth with glowing ember-patterned wings" width="1280" height="720" loading="lazy">
-              </picture>
-              <span class="zoom-chip" aria-hidden="true">Expand</span>
-            </button>
+            <div class="card-video-wrap">
+              <video
+                class="viewport-video"
+                muted
+                loop
+                playsinline
+                preload="none"
+                poster="assets/creature-kilnback.jpg"
+                aria-label="Live Unity 6 clip of armored Kilnbacks curling up, rolling across volcanic basalt, and igniting a blazing trail of fire"
+              >
+                <source src="assets/video/loop-kilnback.mp4?v=20261217c" type="video/mp4">
+              </video>
+              <button
+                type="button"
+                class="zoom-chip zoom-chip-btn"
+                data-lightbox-src="assets/creature-kilnback.jpg"
+                data-lightbox-webp="assets/creature-kilnback.webp"
+                data-lightbox-title="Kilnback — Live Unity 6 armored volcanic roller carving burning trails across the basalt plains"
+                aria-label="Inspect full-size Unity 6 still of the Kilnback"
+              >
+                Expand
+              </button>
+            </div>
             <div class="creature-body">
-              <span class="threat-tag threat-tag-coral">Volcanic Basin · 3D Asset Studio</span>
-              <h3>Cinder Moth</h3>
-              <p>Fans live volcanic embers into a spreading wall of flame across your killbox—interrupt its wingbeat or break up burning patches before the next gust.</p>
+              <span class="threat-tag threat-tag-coral">Volcanic Basin · Live Unity 6</span>
+              <h3>Kilnback</h3>
+              <p>Plated volcanic chargers that curl into armored shells and barrel through infantry formations, leaving scorching fire trails across volcanic ground—sidestep the curl and funnel them across cool stone.</p>
             </div>
           </article>
 
           <article class="creature-card creature-card-swamp reveal-card" data-biome="swamp">
-            <button
-              type="button"
-              class="shot-trigger"
-              data-lightbox-src="assets/creature-lantern-toad.jpg"
-              data-lightbox-webp="assets/creature-lantern-toad.webp"
-              data-lightbox-title="Lantern Toad — Rigged 3D model for Mire Delta with bioluminescent turquoise cheek sacs"
-              aria-label="Inspect full-size 3D render of the Lantern Toad"
-            >
-              <picture>
-                <source srcset="assets/creature-lantern-toad.webp" type="image/webp">
-                <img src="assets/creature-lantern-toad.jpg" alt="Lantern Toad rigged 3D swamp predator with glowing turquoise cheek sacs and dorsal crest" width="1280" height="720" loading="lazy">
-              </picture>
-              <span class="zoom-chip" aria-hidden="true">Expand</span>
-            </button>
-            <div class="creature-body">
-              <span class="threat-tag threat-tag-green">Mire Delta · 3D Asset Studio</span>
-              <h3>Lantern Toad</h3>
-              <p>Listens for colonist footsteps along fog-shrouded marsh banks—halt movement when its turquoise cheek sacs swell or clear its listening range.</p>
+            <div class="card-video-wrap">
+              <video
+                class="viewport-video"
+                muted
+                loop
+                playsinline
+                preload="none"
+                poster="assets/creature-swamp-lord.jpg"
+                aria-label="Live Unity 6 clip of the Wading Cathedral Swamp Lord striding across the marsh and detonating a glowing bio-toxic mire ring"
+              >
+                <source src="assets/video/loop-swamp-lord.mp4?v=20261217c" type="video/mp4">
+              </video>
+              <button
+                type="button"
+                class="zoom-chip zoom-chip-btn"
+                data-lightbox-src="assets/creature-swamp-lord.jpg"
+                data-lightbox-webp="assets/creature-swamp-lord.webp"
+                data-lightbox-title="Swamp Lord — Live Unity 6 Wading Cathedral Biome Titan pulsing a bio-toxic mire eruption around defending crew"
+                aria-label="Inspect full-size Unity 6 still of the Swamp Lord"
+              >
+                Expand
+              </button>
             </div>
-          </article>
-
-          <article class="creature-card creature-card-swamp reveal-card" data-biome="swamp">
-            <button
-              type="button"
-              class="shot-trigger"
-              data-lightbox-src="assets/creature-silt-fiddler.jpg"
-              data-lightbox-webp="assets/creature-silt-fiddler.webp"
-              data-lightbox-title="Silt Fiddler — Rigged 3D model for Mire Delta with massive asymmetric silt-packing claw"
-              aria-label="Inspect full-size 3D render of the Silt Fiddler"
-            >
-              <picture>
-                <source srcset="assets/creature-silt-fiddler.webp" type="image/webp">
-                <img src="assets/creature-silt-fiddler.jpg" alt="Silt Fiddler rigged 3D moss-crusted giant marsh crab with massive orange claw" width="1280" height="720" loading="lazy">
-              </picture>
-              <span class="zoom-chip" aria-hidden="true">Expand</span>
-            </button>
             <div class="creature-body">
-              <span class="threat-tag threat-tag-green">Mire Delta · 3D Asset Studio</span>
-              <h3>Silt Fiddler</h3>
-              <p>Crawls out of wetland shallows to jam resource extractor docks with packed silt—station a colonist beside the rig to clear it and restore output.</p>
+              <span class="threat-tag threat-tag-green">Mire Delta · Live Unity 6</span>
+              <h3>Swamp Lord</h3>
+              <p>A towering four-legged Wading Cathedral Titan that stalks marsh perimeters and detonates an expanding bio-toxic mire ring—evacuate the rim or focus fire before the surge ruptures.</p>
             </div>
           </article>
         </div>
 
         <p class="threats-note">
-          <strong>Work-in-progress sample:</strong> Nineteen distinct regional fauna species are in active production across all four biomes, and these nine shots are only a sample. All models, animations, and behaviors continue to be refined ahead of the public demo.
+          <strong>Work-in-progress sample:</strong> Many more biome creatures and regional variants are actively being modeled, animated, and tuned across all four worlds—these live Unity 6 clips are just a sample, and everything remains subject to change as development continues.
         </p>
       </div>
     </section>
@@ -734,7 +797,7 @@
         <div class="section-head">
           <div>
             <p class="eyebrow">05 · Live Unity 6 Worlds, Models &amp; Interface</p>
-            <h2 id="gallery-heading">Challenge Judgment—Never Eyesight or Patience</h2>
+            <h2 id="gallery-heading">Built to Read Clearly Under Fire</h2>
           </div>
           <p class="section-sub">
             Work-in-progress Unity 6 builds. Every screenshot below is captured directly from the live game engine.
@@ -854,18 +917,18 @@
             <button
               type="button"
               class="shot-trigger"
-              data-lightbox-src="assets/shot-dna-scan.jpg"
-              data-lightbox-webp="assets/shot-dna-scan.webp"
-              data-lightbox-title="Holographic DNA Field Scan — Volumetric scan cone &amp; double-helix particle siphon extracting alien telemetry"
-              aria-label="Inspect full-size screenshot of Holographic DNA Field Scan"
+              data-lightbox-src="assets/shot-titan-combat.jpg"
+              data-lightbox-webp="assets/shot-titan-combat.webp"
+              data-lightbox-title="World-Space Combat Telegraphs — Overhauled 4-legged Magma Beast Titan erupting molten fissures with zero diagnostic UI clutter"
+              aria-label="Inspect full-size screenshot of the Magma Beast Titan world-space lava fault attack"
             >
               <picture>
-                <source srcset="assets/shot-dna-scan.webp" type="image/webp">
-                <img src="assets/shot-dna-scan.jpg" alt="Noxgate colonist performing a volumetric holographic DNA field scan on an alien creature" width="1600" height="900" loading="lazy">
+                <source srcset="assets/shot-titan-combat.webp" type="image/webp">
+                <img src="assets/shot-titan-combat.jpg" alt="Four-legged obsidian Magma Beast Titan erupting glowing molten fissures toward a colony Wind Turbine in Unity 6" width="1600" height="900" loading="lazy">
               </picture>
               <span class="zoom-chip" aria-hidden="true">Expand</span>
             </button>
-            <figcaption><strong>Holographic DNA Field Scan:</strong> Custom URP HLSL scan cone &amp; double-helix siphon turning frontier flora and fallen hostiles into research breakthroughs.</figcaption>
+            <figcaption><strong>World-Space Combat Telegraphs:</strong> Biome Titans communicate intent, timing, and danger areas directly through articulated motion and flowing environmental effects—zero diagnostic ground rings.</figcaption>
           </figure>
 
           <figure class="gallery-item reveal-card">
@@ -901,7 +964,7 @@
             <p class="stat-lbl">Independent text scale, 4 WCAG-AA colorblind palettes &amp; 31 rebindable keys</p>
           </div>
           <div class="pillar-stat reveal-card">
-            <p class="stat-val stat-green">6,000+</p>
+            <p class="stat-val stat-green">7,650+</p>
             <p class="stat-lbl">Automated simulation, determinism &amp; visual quality tests</p>
           </div>
         </div>
@@ -925,7 +988,7 @@
           <li class="rm-card rm-done reveal-card">
             <p class="rm-date">Now · Late 2026</p>
             <h3>Unity 6 Core Playable</h3>
-            <p>4 overhauled Frontier worlds, 28 buildings, 60 wired Astrolabe techs, 19+ regional fauna species, night defense, Rift loop, up to 4P deterministic Steam &amp; LAN co-op, and 6,000+ automated tests running across Windows, macOS &amp; Linux.</p>
+            <p>4 overhauled Frontier worlds, 28 buildings, 60 wired Astrolabe techs, articulated regional predators &amp; 4 Biome Titans, night defense, Rift loop, up to 4P deterministic Steam &amp; LAN co-op, and 7,650+ automated tests running across Windows, macOS &amp; Linux.</p>
           </li>
           <li class="rm-card reveal-card">
             <p class="rm-date">Spring 2027</p>
@@ -996,24 +1059,161 @@
       </div>
     </section>
 
-    <!-- ==================== PRESS & CONTACT ==================== -->
-    <section id="press" class="section" aria-labelledby="press-heading">
+    <!-- ==================== NOTIFY ME & PRESS KIT ==================== -->
+    <section id="notify" class="section" aria-labelledby="notify-heading">
       <div class="container">
-        <div class="press-card reveal-card">
-          <div>
-            <p class="eyebrow">Press, Creators &amp; Partners</p>
-            <h2 id="press-heading">Want a Preview Build or Fact Sheet?</h2>
+        <div class="notify-card reveal-card">
+          <div class="notify-copy">
+            <p class="eyebrow">08 · Steam &amp; Playtest Alerts</p>
+            <h2 id="notify-heading">Get Notified When Steam &amp; Demo Playtests Open</h2>
             <p class="press-desc">
-              Strategy creators, press, and festival scouts can reach Overnight Games directly for Steam preview keys, high-resolution Unity 6 media, or interview requests.
+              Our Steam Coming Soon page is opening shortly, ahead of closed playtests and the <strong>June 14–21, 2027 Steam Next Fest</strong> public demo. Drop your email for major milestone pings only—zero spam, zero third-party tracking.
             </p>
           </div>
-          <div class="press-actions">
-            <a class="btn btn-primary" href="mailto:hello@noxgate.gg?subject=Noxgate%20Inquiry">
-              Email hello@noxgate.gg
-            </a>
-            <a class="btn btn-ghost" href="https://www.youtube.com/@Overnight-Games" target="_blank" rel="noopener noreferrer">
-              YouTube Devlog
-            </a>
+
+          <form
+            id="notify-form"
+            class="notify-form"
+            aria-labelledby="notify-heading"
+            action="mailto:hello@noxgate.gg"
+            method="post"
+            enctype="text/plain"
+          >
+            <!-- Honeypot hidden from keyboard and assistive technology -->
+            <div class="visually-hidden" aria-hidden="true">
+              <label for="notify-company">Leave blank</label>
+              <input type="text" id="notify-company" name="company" tabindex="-1" autocomplete="off">
+            </div>
+
+            <div class="field">
+              <label for="notify-email">Email address <span aria-hidden="true">*</span></label>
+              <span id="notify-email-hint" class="field-hint">Format: you@example.com — used only for Steam launch &amp; playtest notices.</span>
+              <div class="notify-input-row">
+                <input
+                  type="email"
+                  id="notify-email"
+                  name="email"
+                  required
+                  autocomplete="email"
+                  autocorrect="off"
+                  autocapitalize="none"
+                  spellcheck="false"
+                  enterkeyhint="send"
+                  aria-describedby="notify-email-hint"
+                  data-error="notify-email-error"
+                  placeholder="commander@colony.gg"
+                >
+                <button type="submit" id="notify-submit" class="btn btn-primary">Notify Me</button>
+              </div>
+              <p id="notify-email-error" class="error-msg">
+                <span role="img" aria-label="Error">⚠</span> Enter a valid email address in the format you@example.com.
+              </p>
+            </div>
+
+            <p id="notify-status" class="notify-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PRESS KIT & CREATOR MEDIA PACK ==================== -->
+    <section id="press" class="section section-alt" aria-labelledby="press-heading">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">09 · Press Kit &amp; Creator Assets</p>
+            <h2 id="press-heading">Media Pack, Fact Sheet &amp; Preview Keys</h2>
+          </div>
+          <p class="section-sub">
+            Zero-text HD Unity 6 key art, transparent logos, and direct contact for strategy YouTubers, press, and festival scouts.
+          </p>
+        </div>
+
+        <div class="press-kit-grid">
+          <div class="press-panel reveal-card">
+            <h3>Fact Sheet</h3>
+            <dl class="fact-list">
+              <div class="fact-row">
+                <dt>Title</dt>
+                <dd><strong>Noxgate</strong> — <em>"Build for midnight."</em></dd>
+              </div>
+              <div class="fact-row">
+                <dt>Developer</dt>
+                <dd>Overnight Games (Andy Smith · Solo Developer, Apex, NC)</dd>
+              </div>
+              <div class="fact-row">
+                <dt>Genre</dt>
+                <dd>3D Sci-Fi Colony Survival Strategy / Real-Time Defense</dd>
+              </div>
+              <div class="fact-row">
+                <dt>Platforms</dt>
+                <dd>PC on Steam — Windows (x64), macOS (Universal), Linux (x64)</dd>
+              </div>
+              <div class="fact-row">
+                <dt>Modes</dt>
+                <dd>Single-Player + Up to 4-Player Deterministic Steam &amp; LAN Co-op</dd>
+              </div>
+              <div class="fact-row">
+                <dt>Engine</dt>
+                <dd>Unity 6 (6000.3 LTS) · URP 17 Forward+</dd>
+              </div>
+              <div class="fact-row">
+                <dt>Milestones</dt>
+                <dd>Steam Next Fest Demo (June 14–21, 2027) · Target Launch Q4 2027</dd>
+              </div>
+              <div class="fact-row">
+                <dt>Press Contact</dt>
+                <dd><a href="mailto:hello@noxgate.gg?subject=Noxgate%20Press%20%2F%20Creator%20Inquiry">hello@noxgate.gg</a></dd>
+              </div>
+            </dl>
+            <div class="press-actions">
+              <a class="btn btn-primary" href="mailto:hello@noxgate.gg?subject=Noxgate%20Preview%20Key%20Request">
+                Request Preview Key
+              </a>
+              <button type="button" id="copy-press-email" class="btn btn-ghost">
+                Copy hello@noxgate.gg
+              </button>
+            </div>
+            <p id="copy-email-status" class="notify-status" role="status" aria-live="polite"></p>
+          </div>
+
+          <div class="press-panel reveal-card">
+            <h3>Zero-Text Creator &amp; Thumbnail Downloads</h3>
+            <p class="press-panel-sub">
+              Free for editorial coverage, YouTube thumbnails, livestreams, and festival directories—100% live Unity 6 captures with zero baked text or HUD clutter.
+            </p>
+            <ul class="press-downloads">
+              <li>
+                <a href="assets/press/noxgate-wordmark-transparent.png" download="noxgate-wordmark-transparent.png">
+                  <span class="dl-title">NOXGATE Wordmark Logo (Transparent PNG)</span>
+                  <span class="dl-meta">1233×420 · Alpha PNG · Thumbnail Ready</span>
+                </a>
+              </li>
+              <li>
+                <a href="assets/press/noxgate-keyart-dropship-gate-hd.jpg" download="noxgate-keyart-dropship-gate-hd.jpg">
+                  <span class="dl-title">Key Art — Dropship &amp; Open Noxgate at Midnight</span>
+                  <span class="dl-meta">1920×1080 HD · Zero Text · Zero HUD</span>
+                </a>
+              </li>
+              <li>
+                <a href="assets/press/noxgate-quantum-umbra-breach-hd.jpg" download="noxgate-quantum-umbra-breach-hd.jpg">
+                  <span class="dl-title">Quantum Umbra Noxgate — Squad Threshold Breach</span>
+                  <span class="dl-meta">1920×1080 HD · Live Unity 6</span>
+                </a>
+              </li>
+              <li>
+                <a href="assets/press/noxgate-magma-beast-titan-hd.jpg" download="noxgate-magma-beast-titan-hd.jpg">
+                  <span class="dl-title">Volcanic Basin — Magma Beast Titan Molten Faults</span>
+                  <span class="dl-meta">1920×1080 HD · World-Space Combat</span>
+                </a>
+              </li>
+              <li>
+                <a href="assets/press/noxgate-fungal-canyon-hd.jpg" download="noxgate-fungal-canyon-hd.jpg">
+                  <span class="dl-title">Fungal Frontier — 5× Turquoise Canyon Landscape</span>
+                  <span class="dl-meta">1920×1080 HD · Live Unity 6</span>
+                </a>
+              </li>
+            </ul>
           </div>
         </div>
       </div>
@@ -1027,6 +1227,7 @@
         <p class="footer-meta">Independent solo studio · Built with Unity 6</p>
       </div>
       <div class="footer-links">
+        <a href="#press">Press Kit</a>
         <a href="https://www.youtube.com/@Overnight-Games" target="_blank" rel="noopener noreferrer">YouTube</a>
         <a href="mailto:hello@noxgate.gg">hello@noxgate.gg</a>
         <a href="#top">Back to top ↑</a>

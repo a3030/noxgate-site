@@ -5,8 +5,9 @@
 // 4. Prism Owl Live Unity 6 <-> 25-Bone Blender Rig toggle + biome bestiary filter.
 // 5. Native <dialog closedby="any"> screenshot lightbox with Safari fallback.
 
-const STEAM_APP_URL = ""; // Flip to "https://store.steampowered.com/app/4501070/Noxgate/?utm_source=noxgate_site&utm_medium=web&utm_campaign=coming_soon" when Steam is live!
-const TRAILER_YOUTUBE_ID = "xBic9y7Ay2c"; // Devlog #8 (swap to Launch Trailer ID when published!)
+const STEAM_APP_URL = ""; // Flip to Steam store URL once Valve review clears!
+const TRAILER_YOUTUBE_ID = "vAaQD_kfP8o"; // Official Gameplay Trailer | Build for Midnight
+const NOTIFY_ENDPOINT = ""; // Optional: drop a Formspree / Buttondown / Worker POST URL here; falls back to mailto:hello@noxgate.gg when empty.
 
 (() => {
   const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
@@ -29,11 +30,11 @@ const TRAILER_YOUTUBE_ID = "xBic9y7Ay2c"; // Devlog #8 (swap to Launch Trailer I
       const playBtn = document.createElement("button");
       playBtn.type = "button";
       playBtn.className = "btn btn-primary";
-      playBtn.textContent = "Play Devlog #8 (4K)";
+      playBtn.textContent = "Play Official Trailer";
       playBtn.addEventListener("click", () => {
         const iframe = document.createElement("iframe");
         iframe.src = `https://www.youtube-nocookie.com/embed/${encodeURIComponent(TRAILER_YOUTUBE_ID)}?autoplay=1&rel=0`;
-        iframe.title = "Noxgate Devlog #8 — Unity 6";
+        iframe.title = "NOXGATE — Official Gameplay Trailer | Build for Midnight";
         iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
         iframe.allowFullscreen = true;
         stage.innerHTML = "";
@@ -121,9 +122,9 @@ const TRAILER_YOUTUBE_ID = "xBic9y7Ay2c"; // Devlog #8 (swap to Launch Trailer I
       name: "Fungal Frontier",
       badge: "Bioluminescent Canopy",
       tagClass: "threat-tag threat-tag-violet",
-      threats: "Native Fauna: Spore Swarmers, Mush Lords & Spore Titans",
+      threats: "Native Threats: Spore Swarmers, Wall Sappers, Mushroom Lords & Spore Titans",
       desc: "Towering bioluminescent mushroom groves, glowing turquoise canyon cascades, and pulsing mycelial veins that light up the frontier floor once nightfall hits.",
-      cta: "Inspect Fungal Fauna ↓",
+      cta: "Inspect Fungal Creatures ↓",
       dayAlt: "Fungal Frontier colony at noon (12:00) in Unity 6",
       nightAlt: "Fungal Frontier colony at midnight (21:00) in Unity 6 with glowing mycelial veins and spotlights",
     },
@@ -131,9 +132,9 @@ const TRAILER_YOUTUBE_ID = "xBic9y7Ay2c"; // Devlog #8 (swap to Launch Trailer I
       name: "Frozen Expanse",
       badge: "Glacial Frontier",
       tagClass: "threat-tag threat-tag-cyan",
-      threats: "Native Fauna: Prism Owls, Compass Elks & Veil Rays",
+      threats: "Native Threats: Prism Owls & Ice Lords (more species in development)",
       desc: "Wind-sculpted snowfields and cracked glacial rivers where habitat warmth, power grid discipline, and overlapping spotlight arcs decide who sees dawn.",
-      cta: "Inspect Ice Fauna ↓",
+      cta: "Inspect Ice Creatures ↓",
       dayAlt: "Frozen Expanse colony at noon (12:00) in Unity 6",
       nightAlt: "Frozen Expanse colony at midnight (21:00) in Unity 6 with sweeping spotlights and moonlit snow",
     },
@@ -141,9 +142,9 @@ const TRAILER_YOUTUBE_ID = "xBic9y7Ay2c"; // Devlog #8 (swap to Launch Trailer I
       name: "Volcanic Basin",
       badge: "Molten Faultlines",
       tagClass: "threat-tag threat-tag-coral",
-      threats: "Native Fauna: Basalt Drummers, Cinder Moths & Bellows Snails",
+      threats: "Native Threats: Magma Beasts & Kilnbacks (more species in development)",
       desc: "Branching magma fissures and jagged basalt crags—high geothermal energy potential paired with searing volcanic night raids that ignite the dark.",
-      cta: "Inspect Lava Fauna ↓",
+      cta: "Inspect Lava Creatures ↓",
       dayAlt: "Volcanic Basin colony at noon (12:00) in Unity 6",
       nightAlt: "Volcanic Basin colony at midnight (21:00) in Unity 6 with glowing magma rivers and turret spotlights",
     },
@@ -151,9 +152,9 @@ const TRAILER_YOUTUBE_ID = "xBic9y7Ay2c"; // Devlog #8 (swap to Launch Trailer I
       name: "Mire Delta",
       badge: "Bioluminescent Marsh",
       tagClass: "threat-tag threat-tag-green",
-      threats: "Native Fauna: Lantern Toads, Silt Fiddlers & Current Weavers",
+      threats: "Native Threats: Wading Cathedral Swamp Lords & marsh ambushers",
       desc: "Reflective wetland banks and dense stilt-tree groves turning into an emerald-lit nocturnal labyrinth that rewards smart chokepoint defense.",
-      cta: "Inspect Swamp Fauna ↓",
+      cta: "Inspect Swamp Creatures ↓",
       dayAlt: "Mire Delta colony at noon (12:00) in Unity 6",
       nightAlt: "Mire Delta colony at midnight (21:00) in Unity 6 with glowing domes and emerald night lighting",
     },
@@ -312,7 +313,8 @@ const TRAILER_YOUTUBE_ID = "xBic9y7Ay2c"; // Devlog #8 (swap to Launch Trailer I
       if (match) shown++;
     });
     if (filterStatus) {
-      filterStatus.textContent = `Showing ${shown} regional fauna in ${BIOME_NAMES[biome] || biome}`;
+      const noun = shown === 1 ? "live Unity 6 creature" : "live Unity 6 creatures";
+      filterStatus.textContent = `Showing ${shown} ${noun} in ${BIOME_NAMES[biome] || biome}`;
     }
   }
 
@@ -329,7 +331,180 @@ const TRAILER_YOUTUBE_ID = "xBic9y7Ay2c"; // Devlog #8 (swap to Launch Trailer I
     });
   }
 
-  // 7) Native <dialog closedby="any"> Screenshot Lightbox with Safari fallback
+  // 7) Accessible Notify-Me Form (:user-invalid + ARIA sync + fallback) & Press Email Copy
+  const notifyForm = document.getElementById("notify-form");
+  const notifyEmail = document.getElementById("notify-email");
+  const notifyStatus = document.getElementById("notify-status");
+  const notifySubmit = document.getElementById("notify-submit");
+  const notifyCompany = document.getElementById("notify-company");
+  const copyPressBtn = document.getElementById("copy-press-email");
+  const copyStatus = document.getElementById("copy-email-status");
+
+  if (notifyForm && notifyEmail) {
+    const linkError = (el, shown) => {
+      const errorId = el.dataset.error;
+      if (!errorId) return;
+      const ids = (el.getAttribute("aria-describedby") || "")
+        .split(/\s+/)
+        .filter((id) => id && id !== errorId);
+      if (shown) ids.push(errorId);
+      if (ids.length) el.setAttribute("aria-describedby", ids.join(" "));
+      else el.removeAttribute("aria-describedby");
+    };
+
+    const announcer = document.createElement("div");
+    announcer.setAttribute("aria-live", "polite");
+    announcer.classList.add("visually-hidden");
+    document.body.append(announcer);
+    let announceTimer;
+    let announcedField;
+
+    const spokenText = (node) => {
+      const copy = node.cloneNode(true);
+      copy.querySelectorAll('[aria-hidden="true"]').forEach((n) => n.remove());
+      copy.querySelectorAll('[role="img"][aria-label]').forEach((n) => {
+        n.replaceWith(`${n.getAttribute("aria-label")}: `);
+      });
+      return copy.textContent.replace(/\s+/g, " ").trim();
+    };
+
+    const announceError = (el) => {
+      const error = document.getElementById(el.dataset.error);
+      if (!error) return;
+      const label = el.labels?.[0] ? `${spokenText(el.labels[0])}: ` : "";
+      clearTimeout(announceTimer);
+      announcer.textContent = "";
+      announcedField = el;
+      announceTimer = setTimeout(() => {
+        announcer.textContent = label + spokenText(error);
+      }, 500);
+    };
+
+    const supportsUserInvalid = typeof CSS !== "undefined" && CSS.supports("selector(:user-invalid)");
+    const dirtyState = new WeakMap();
+    const flagged = new WeakSet();
+    const announced = new WeakSet();
+
+    const syncFieldAria = (el, announce = false) => {
+      if (!el.matches?.("input, select, textarea")) return;
+      const invalid = supportsUserInvalid
+        ? el.matches(":user-invalid")
+        : el.classList.contains("user-invalid-fallback");
+      const field = el.closest(".field");
+      if (invalid) {
+        if (announce && !announced.has(el)) {
+          announceError(el);
+          announced.add(el);
+        }
+        el.setAttribute("aria-invalid", "true");
+        if (field) field.classList.add("is-invalid");
+        linkError(el, true);
+        flagged.add(el);
+      } else if (flagged.has(el) || el.getAttribute("aria-invalid") !== "true") {
+        el.setAttribute("aria-invalid", "false");
+        if (field) field.classList.remove("is-invalid");
+        linkError(el, false);
+        flagged.delete(el);
+        announced.delete(el);
+        if (announcedField === el) {
+          clearTimeout(announceTimer);
+          announcer.textContent = "";
+        }
+      }
+    };
+
+    notifyEmail.setAttribute("aria-invalid", "false");
+
+    notifyEmail.addEventListener("blur", () => {
+      if (!supportsUserInvalid) {
+        const st = dirtyState.get(notifyEmail) || { interacted: false, blurred: false };
+        st.blurred = true;
+        dirtyState.set(notifyEmail, st);
+        if (st.interacted) {
+          notifyEmail.classList.toggle("user-invalid-fallback", !notifyEmail.validity.valid);
+          notifyEmail.classList.toggle("user-valid-fallback", notifyEmail.validity.valid);
+        }
+      }
+      syncFieldAria(notifyEmail, true);
+    });
+
+    notifyEmail.addEventListener("input", () => {
+      if (!supportsUserInvalid) {
+        const st = dirtyState.get(notifyEmail) || { interacted: false, blurred: false };
+        st.interacted = true;
+        dirtyState.set(notifyEmail, st);
+        if (st.blurred) {
+          notifyEmail.classList.toggle("user-invalid-fallback", !notifyEmail.validity.valid);
+          notifyEmail.classList.toggle("user-valid-fallback", notifyEmail.validity.valid);
+        }
+      }
+      if (notifyEmail.hasAttribute("aria-invalid")) syncFieldAria(notifyEmail, false);
+    });
+
+    notifyEmail.addEventListener("invalid", () => {
+      if (!supportsUserInvalid) {
+        dirtyState.set(notifyEmail, { interacted: true, blurred: true });
+        notifyEmail.classList.add("user-invalid-fallback");
+        notifyEmail.classList.remove("user-valid-fallback");
+      }
+      announced.add(notifyEmail);
+      syncFieldAria(notifyEmail, false);
+    });
+
+    notifyForm.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      if (notifyCompany && notifyCompany.value.trim() !== "") return;
+      if (!notifyEmail.checkValidity()) {
+        notifyEmail.focus();
+        syncFieldAria(notifyEmail, false);
+        return;
+      }
+
+      const email = notifyEmail.value.trim();
+      if (NOTIFY_ENDPOINT) {
+        if (notifySubmit) notifySubmit.disabled = true;
+        if (notifyStatus) notifyStatus.textContent = "Subscribing...";
+        try {
+          const resp = await fetch(NOTIFY_ENDPOINT, {
+            method: "POST",
+            headers: { "Content-Type": "application/json", Accept: "application/json" },
+            body: JSON.stringify({ email, source: "noxgate.gg" }),
+          });
+          if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
+          if (notifyStatus) notifyStatus.textContent = "You're on the list for Steam launch & demo alerts.";
+          notifyForm.reset();
+          syncFieldAria(notifyEmail, false);
+        } catch {
+          if (notifyStatus) {
+            notifyStatus.textContent = "Couldn't reach signup server—email hello@noxgate.gg directly to join the list.";
+          }
+        } finally {
+          if (notifySubmit) notifySubmit.disabled = false;
+        }
+        return;
+      }
+
+      const subject = encodeURIComponent("Noxgate Steam & Playtest Alerts");
+      const body = encodeURIComponent(`Please notify me when the Noxgate Steam page and demo playtests open.\n\nEmail: ${email}`);
+      window.location.href = `mailto:hello@noxgate.gg?subject=${subject}&body=${body}`;
+      if (notifyStatus) {
+        notifyStatus.textContent = `Opening your mail app to send ${email} to hello@noxgate.gg (or email hello@noxgate.gg directly).`;
+      }
+    });
+  }
+
+  if (copyPressBtn) {
+    copyPressBtn.addEventListener("click", async () => {
+      try {
+        await navigator.clipboard.writeText("hello@noxgate.gg");
+        if (copyStatus) copyStatus.textContent = "Copied hello@noxgate.gg to clipboard.";
+      } catch {
+        if (copyStatus) copyStatus.textContent = "Press email: hello@noxgate.gg";
+      }
+    });
+  }
+
+  // 8) Native <dialog closedby="any"> Screenshot Lightbox with Safari fallback
   const dialog = document.getElementById("lightbox");
   const imgEl = document.getElementById("lightbox-img");
   const webpEl = document.getElementById("lightbox-webp");
